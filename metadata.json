@@ -1,0 +1,6 @@
+{
+  "name": "Syllabus to Solutions",
+  "description": "Universal AI-powered academic-to-industry semantic mapping platform connecting syllabus topics to real-world AI applications and practical student projects.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
